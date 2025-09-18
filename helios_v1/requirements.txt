@@ -1,0 +1,12 @@
+# Core Libraries
+pandas
+numpy
+requests
+pydantic
+apscheduler
+python-dotenv
+
+# API SDKs
+polygon-api-client
+alpaca-trade-api
+newsapi-python
